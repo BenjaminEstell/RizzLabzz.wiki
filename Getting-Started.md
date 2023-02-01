@@ -7,6 +7,8 @@ https://github.com/eecs441staff/441template/wiki/0.-Getting-Started
 
 Go to /frontend/music-sharing-network/ in the github repo and double-click music-sharing-network.xcodeproj to open the Xcode project. Select the music-sharing-network project in the sidebar, in the middle pane select Signing & Capabilities, and select a team to use when building and running the app. In the upper-left corner of the window, select a device on which to run the project. Click the run button (also in the upper left) to build and run the project on the device you selected. If you want to play the audio from a post's song, have the Spotify app downloaded on your selected mobile device and sign in to your Spotify account. If you neglect to install and/or sign in to Spotify, clicking the Spotify button next to a song will open that song on spotify.com instead.
 
+## Third-Party Dependencies
+
 # Backend
 
 1. Clone the github repo to the machine that you wish to run the server on.
