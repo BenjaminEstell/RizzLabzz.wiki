@@ -27,5 +27,6 @@ TBD
 - OpenCV https://opencv.org/
 - Scikit-Image https://scikit-image.org/
 - Glide https://github.com/bumptech/glide
+- Keras-OCR https://keras-ocr.readthedocs.io/en/latest/
 
 # Sentiment Analysis
