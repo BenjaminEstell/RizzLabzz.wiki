@@ -20,7 +20,7 @@ TBD
 
 ## Third-Party Dependencies
 
-- Cloud Vision
+- Cloud Vision https://cloud.google.com/vision/docs/how-to
 - 
 
 # Sentiment Analysis
