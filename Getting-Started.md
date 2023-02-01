@@ -20,6 +20,7 @@ TBD
 
 ## Third-Party Dependencies
 
-
+- Cloud Vision
+- 
 
 # Sentiment Analysis
