@@ -21,6 +21,11 @@ TBD
 ## Third-Party Dependencies
 
 - Cloud Vision https://cloud.google.com/vision/docs/how-to
-- 
+- OkHttp https://square.github.io/okhttp/
+- NumPy https://numpy.org/doc/stable/user/whatisnumpy.html
+- Gson https://github.com/google/gson/blob/master/UserGuide.md
+- OpenCV https://opencv.org/
+- Scikit-Image https://scikit-image.org/
+- Glide https://github.com/bumptech/glide
 
 # Sentiment Analysis
