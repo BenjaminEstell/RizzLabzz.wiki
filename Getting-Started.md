@@ -28,3 +28,9 @@ Go to /frontend/music-sharing-network/ in the github repo and double-click music
 8. Run the server (python3 app.py)
 
 A copy of the server should now be running locally at localhost:8080.
+
+## Server Deployment
+
+## Third-Party Dependencies
+
+#Sentiment Analysis
