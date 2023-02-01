@@ -21,7 +21,7 @@ Go to /frontend/music-sharing-network/ in the github repo and double-click music
 
 6. Create the sentiment analysis model (python3 sentimentanalysis/svc.py)
 
-Note: Make sure the machine has at least 200 MB of space for the sentiment analysis model.
+> Note: Make sure the machine has at least 200 MB of space for the sentiment analysis model.
 
 7. Verify that the sentimentanalysis folder has the file model.sav in it.
 
