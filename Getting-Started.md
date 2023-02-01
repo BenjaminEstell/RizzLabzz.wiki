@@ -32,5 +32,3 @@ To deploy any changes to the hosted server:
 - Scikit-Image https://scikit-image.org/
 - Glide https://github.com/bumptech/glide
 - Keras-OCR https://keras-ocr.readthedocs.io/en/latest/
-
-# Sentiment Analysis
