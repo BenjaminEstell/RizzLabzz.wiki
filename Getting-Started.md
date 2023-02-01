@@ -10,6 +10,8 @@ TBD
 
 ## Third-Party Dependencies
 
+None, our frontend will be all our own design
+
 # Backend
 
 TBD
@@ -17,5 +19,7 @@ TBD
 ## Server Deployment
 
 ## Third-Party Dependencies
+
+
 
 # Sentiment Analysis
