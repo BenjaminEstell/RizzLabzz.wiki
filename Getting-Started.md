@@ -15,7 +15,7 @@ Go to /frontend/music-sharing-network/ in the github repo and double-click music
 
 3. Initialize a python virtual environment (python3 -m venv env)
 
-4. Activate your python virtual enviroment (source env/bin/activate)
+4. Activate your python virtual environment (source env/bin/activate)
 
 5. Install the necessary dependencies (pip install -r requirements.txt)
 
@@ -33,4 +33,4 @@ A copy of the server should now be running locally at localhost:8080.
 
 ## Third-Party Dependencies
 
-#Sentiment Analysis
+# Sentiment Analysis
