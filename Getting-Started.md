@@ -18,6 +18,10 @@ TBD
 
 ## Server Deployment
 
+The server is currently hosted at (TBD)
+
+To deploy any changes to the hosted server:
+
 ## Third-Party Dependencies
 
 - Cloud Vision https://cloud.google.com/vision/docs/how-to
