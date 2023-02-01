@@ -6,7 +6,7 @@ https://github.com/eecs441staff/441template/wiki/0.-Getting-Started
 
 # Frontend
 
-TBD
+Go to /frontend/gymbro/ in the github repo and double-click (TBD)
 
 ## Third-Party Dependencies
 
