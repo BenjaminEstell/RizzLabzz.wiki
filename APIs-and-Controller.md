@@ -5,6 +5,17 @@ Sends captured or uploaded image to server and returns machine identification, u
 ### Request Parameters
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
-| image |    unsure | JPG  | captured or uploaded image|
+| image |   unsure | JPG  | captured or uploaded image|
+
+### Returns
+| Key   | Container | Type | Description |
+|-------|-----------|------|-------------|
+| image |   unsure | JPG  | captured or uploaded image|
+| image |   unsure | JPG  | captured or uploaded image|
+| image |   unsure | JPG  | captured or uploaded image|
+| image |   unsure | JPG  | captured or uploaded image|
+| image |   unsure | JPG  | captured or uploaded image|
+| image |   unsure | JPG  | captured or uploaded image|
+### Response Codes
 
 
