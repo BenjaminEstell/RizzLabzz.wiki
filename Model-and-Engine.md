@@ -7,3 +7,6 @@
 ## Frontend
 The user starts by opening up the GymBro app on their phone, where they will be presented with a frontend written in Kotlin. Next, the user will be able to either take a photo of a gym machine in the app or choose an image from their existing photos. Once an image has been selected, it is sent to the app's Router API, which will forward the image to the backend server.
 
+## Backend
+Gymbro's backend will be written in Python, and the server hosting is currently TBD. Upon receiving an image, the backend server sends it to the GCP CV Network, which identifies the machine and manufacturer of the highest confidence level. The GCP CV Network will use Google Cloud's Vertex AI Vision, and the CV model will be trained using physically obtained images of machines in local gyms. External sources may also be referenced for gathering training data. If a machine has been successfully identified, the image will be cropped to only include the machine and sent back to the backend server, which will forward the edited image to the GCP Text Extraction Network.
+
