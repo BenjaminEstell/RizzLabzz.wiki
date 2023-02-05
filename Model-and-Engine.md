@@ -7,4 +7,3 @@
 ## Frontend
 The user starts by opening up the GymBro app on their phone, where they will be presented with a frontend written in Kotlin. Next, the user will be able to either take a photo of a gym machine in the app or choose an image from their existing photos. Once an image has been selected, it is sent to the app's Router API.
 
-## Router
