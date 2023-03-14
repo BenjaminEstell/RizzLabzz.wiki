@@ -81,10 +81,10 @@ Sends machine instructions, muscle information, machine images (gifs), and muscl
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
 | machine-type| JSON | String | Machine type |
-| machine-usage-instructions| JSON | String | Paragraph of instructions |
-| machine-usage-photo| Image | GIF | Gif showing proper machine use |
-| machine-muscles-targeted| JSON | String | Paragraph of information on muscles targeted by the machine |
-| machine-muscles-photo| Image | JPG  | Image showing muscles targeted by the machine |
+| machine-instructions| JSON | String | Paragraph of instructions |
+| machine-gif| Image | GIF | Gif showing proper machine use |
+| muscles| JSON | String | Paragraph of information on muscles targeted by the machine |
+| muscle-image| Image | JPG  | Image showing muscles targeted by the machine |
 | related-machines| JSON Array | String Array | List of machines (machine-type) that target the same muscle group |
 
 ### Returns
