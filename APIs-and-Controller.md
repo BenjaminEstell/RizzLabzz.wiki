@@ -80,6 +80,7 @@ Sends machine instructions, muscle information, machine images (gifs), and muscl
 ### Request Parameters
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
+| table | JSON | String | table to insert info into |
 | machine-type| JSON | String | Machine type |
 | machine-instructions| JSON | String | Paragraph of instructions |
 | machine-gif| Image | GIF | Gif showing proper machine use |
