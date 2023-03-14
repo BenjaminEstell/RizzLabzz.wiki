@@ -23,6 +23,7 @@ Sends captured or uploaded image to server and returns machine identification, u
 |------|----------|
 | 200 | Success |
 | 400 | Invalid parameters |
+| 404 | Invalid request type |
 | 500 | Server error |
 | 505 | No machine detected |
 
@@ -93,6 +94,7 @@ Nothing
 |------|----------|
 | 200 | Success |
 | 400 | Invalid parameters |
+| 404 | Invalid request type |
 | 500 | Server error |
 
 # Third-Party SDKs
