@@ -6,7 +6,7 @@
 
 ## Home Screen
 GymBro opens to viewfinder.
-GymBro button returns users to home to analyze another machine.
+GymBro button returns users to home to analyze another machine. This button was made more prominent because of poor performance on our usability tests.
 Shutter button captures image and begins analyzing.
 Gallery icon allows users to upload an image from the gallery.
 
@@ -19,8 +19,8 @@ Automatically moves to next view when data returns from server.
 ![Untitled drawing (3)](https://user-images.githubusercontent.com/122689291/226001882-da0b5a9a-e1ec-4dfb-8dba-9979fdd9cd0c.jpg)
 
 ## Displayed Information and Machine Card
-Machine information is scrollable.
-GymBro button and “x” button return users to home to analyze another machine.
+Machine information is scrollable, allowing users to see more or less of the machine card and return home to analyze another machine.
+GymBro button and “x” button return users to home to analyze another machine. This button was added because of poor user performance on usability test task #2. (0% success rate) 
 Similar machines links to machine info of similar machines.
 
 ![Untitled drawing (4)](https://user-images.githubusercontent.com/122689291/226001955-13dd1eb1-476b-4f37-9856-80d62c1f2750.jpg)
