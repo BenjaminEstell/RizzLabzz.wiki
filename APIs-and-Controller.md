@@ -27,16 +27,11 @@ Sends captured or uploaded image to server and returns machine identification, u
 | 500 | Server error |
 | 505 | No machine detected |
 
-### JSON Example
+### Multipart JSON Example
 ```
 {
     "machine-type": "Leg Press",
-    "machine-bounding-box" : {
-        x: 45,
-        y: 50,
-        height: 120,
-        width: 20
-    }
+    "annotated-image": [image] 
     "machine-usage-instructions" :  “Load the machine with the desired weight and take a seat.
 Sit down and position your feet on the sled with a shoulder width stance.
 Take a deep breath, extend your legs, and unlock the safeties.
