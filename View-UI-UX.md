@@ -20,4 +20,5 @@ Automatically moves to next view when data returns from server.
 Machine information is scrollable.
 GymBro button and “x” button return users to home to analyze another machine.
 Similar machines links to machine info of similar machines.
+
 ![Untitled drawing (4)](https://user-images.githubusercontent.com/122689291/226001955-13dd1eb1-476b-4f37-9856-80d62c1f2750.jpg)
