@@ -11,7 +11,7 @@ Sends captured or uploaded image to server and returns machine identification, u
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
 | machine-type| JSON | String | Machine type |
-| machine-bounding-box| JSON | List of coordinates | Top left corner coordinate, height, and width of the machine's bounding box |
+| annotated-image | JSON | JPG | Same image sent to server plus bounding box superimposed on it |
 | machine-usage-instructions| JSON | String | Paragraph of instructions |
 | machine-usage-photo| Image | GIF | Gif showing proper machine use |
 | machine-muscles-targeted| JSON | String | Paragraph of information on muscles targeted by the machine |
