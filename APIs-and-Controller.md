@@ -11,7 +11,7 @@ Sends captured or uploaded image to server and returns machine identification, u
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
 | machine-type| JSON | String | Machine type |
-| machine-bounding-box| JSON | List of coordinates | coordinates of the machine's bounding box |
+| machine-bounding-box| JSON | List of coordinates | Top left corner coordinate, height, and width of the machine's bounding box |
 | machine-usage-instructions| JSON | String | Paragraph of instructions |
 | machine-usage-photo| Image | GIF | Gif showing proper machine use |
 | machine-muscles-targeted| JSON | String | Paragraph of information on muscles targeted by the machine |
@@ -32,10 +32,10 @@ Sends captured or uploaded image to server and returns machine identification, u
 {
     "machine-type": "Leg Press",
     "machine-bounding-box" : {
-        x1: 45,
-        y1: 50,
-        x2: 120,
-        y2: 20
+        x: 45,
+        y: 50,
+        height: 120,
+        width: 20
     }
     "machine-usage-instructions" :  “Load the machine with the desired weight and take a seat.
 Sit down and position your feet on the sled with a shoulder width stance.
