@@ -9,11 +9,13 @@ GymBro opens to viewfinder.
 GymBro button returns users to home to analyze another machine.
 Shutter button captures image and begins analyzing.
 Gallery icon allows users to upload an image from the gallery.
+
 ![Untitled drawing (2)](https://user-images.githubusercontent.com/122689291/226001801-2d807c17-be53-4eb7-a589-46cd0e0fcbdd.jpg)
 
 ## Image Processing
 Analyzing view displayed while server processes image.
 Automatically moves to next view when data returns from server.
+
 ![Untitled drawing (3)](https://user-images.githubusercontent.com/122689291/226001882-da0b5a9a-e1ec-4dfb-8dba-9979fdd9cd0c.jpg)
 
 ## Displayed Information and Machine Card
