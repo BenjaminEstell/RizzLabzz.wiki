@@ -41,7 +41,7 @@ Repeat for desired reps.",
 }
 ```
 
-![API Visual](https://user-images.githubusercontent.com/122689291/216469883-49b6a5f2-ff24-46e2-afaf-e3d9fad0660c.jpg)
+![API Visual](https://user-images.githubusercontent.com/71560627/226142246-1b3a70e4-aebf-4f3b-970d-19f6415329aa.png)
 
 ## Get Related Machines
 Sends related machine title to server and returns machine identification, usage instructions, muscle groups targeted, and similar machines.
@@ -86,6 +86,8 @@ Nothing
 | 400 | Invalid parameters |
 | 404 | Invalid request type |
 | 500 | Server error |
+
+![API Visual (2)](https://user-images.githubusercontent.com/71560627/226142314-d40eeb71-1dbd-44d2-9ad5-e4d2b00f3003.png)
 
 # Third-Party SDKs
 ##### Roboflow Object Detection Inference. https://docs.roboflow.com/adding-data/object-detection 
