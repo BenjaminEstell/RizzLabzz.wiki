@@ -5,13 +5,12 @@ Sends captured or uploaded image to server and returns machine identification, u
 ### Request Parameters
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
-| image |   multipart/form-data| JPG | captured or uploaded image|
+| label | JSON | string | machine label |
 
 ### Returns
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
 | machine-type| JSON | String | Machine type |
-| annotated-image | JSON | JPG | Same image sent to server plus bounding box superimposed on it |
 | machine-usage-instructions| JSON | String | Paragraph of instructions |
 | machine-usage-photo| Image | GIF | Gif showing proper machine use |
 | machine-muscles-targeted| JSON | String | Paragraph of information on muscles targeted by the machine |
