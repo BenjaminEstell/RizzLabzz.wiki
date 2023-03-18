@@ -1,11 +1,11 @@
 # API
 ## Get Machine Information
 Sends captured or uploaded image to server and returns machine identification, usage instructions, muscle groups targeted, and similar machines.
-### Endpoint: *GET /machine/*
+### Endpoint: *GET /machine/<label>*
 ### Request Parameters
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
-| label | JSON | string | machine label |
+| label | URL | string | machine label |
 
 ### Returns
 | Key   | Container | Type | Description |
