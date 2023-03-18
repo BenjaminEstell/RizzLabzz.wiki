@@ -94,7 +94,7 @@ Nothing
 | 500 | Server error |
 
 # Third-Party SDKs
-##### Google Cloud’s Vertex AI Object Detection
+##### Roboflow Object Detection Inference. https://docs.roboflow.com/adding-data/object-detection 
 ##### Google Cloud’s Optical Text Detection
 ##### OkHttp SDK
 
