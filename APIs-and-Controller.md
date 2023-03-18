@@ -87,7 +87,7 @@ Nothing
 | 404 | Invalid request type |
 | 500 | Server error |
 
-![API Visual (2)](https://user-images.githubusercontent.com/71560627/226142314-d40eeb71-1dbd-44d2-9ad5-e4d2b00f3003.png)
+![API Visual (2)](https://user-images.githubusercontent.com/71560627/226142345-fe421c39-8e6a-43a8-a066-a4ad4556b338.png)
 
 # Third-Party SDKs
 ##### Roboflow Object Detection Inference. https://docs.roboflow.com/adding-data/object-detection 
