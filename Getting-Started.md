@@ -14,17 +14,11 @@ TBD
 
 ## Server Deployment
 
-The server is currently hosted at (TBD)
+The server is currently hosted at 34.73.120.24
 
 To deploy any changes to the hosted server:
 
 ## Third-Party Dependencies
 
-- Cloud Vision https://cloud.google.com/vision/docs/how-to
-- OkHttp https://square.github.io/okhttp/
-- NumPy https://numpy.org/doc/stable/user/whatisnumpy.html
-- Gson https://github.com/google/gson/blob/master/UserGuide.md
-- OpenCV https://opencv.org/
-- Scikit-Image https://scikit-image.org/
-- Glide https://github.com/bumptech/glide
-- Keras-OCR https://keras-ocr.readthedocs.io/en/latest/
+- Roboflow https://github.com/roboflow
+
