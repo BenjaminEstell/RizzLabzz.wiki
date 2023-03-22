@@ -1,6 +1,45 @@
 # API
-## Get Machine Information
+## Get Machine Information (GET version for Skeletal Product. POST version for MVP)
 Sends captured or uploaded image to server and returns machine identification, usage instructions, muscle groups targeted, and similar machines.
+### Endpoint: *POST/machine/* label
+Image label passed in the URL above
+### Request Parameters
+| Key   | Container | Type | Description |
+|-------|-----------|------|-------------|
+| label | URL | string | machine label |
+| image | Multipart Form | JPG | cropped machine image |
+
+### Returns
+| Key   | Container | Type | Description |
+|-------|-----------|------|-------------|
+| machine-info| JSON | String | Machine label, machine usage instructions, and machine gif URL |
+
+### Response Codes
+| Code | Description |
+|------|----------|
+| 200 | Success |
+| 400 | Invalid parameters |
+| 404 | Invalid request type |
+| 500 | Server error |
+
+### JSON Example
+```
+{
+	"machine-info": [
+		"lying-down-leg-curl",
+		"The lying leg curl is a great exercise to isolate the hamstrings. 
+Set up for the leg curl by selecting the weight you want to use on the stack and adjusting the padding to suit your leg length.
+Lay face down on the machine. The padding should be positioned just above the back of your ankles. 
+If it's higher than that, adjust the length.
+Tense up the hamstrings by taking the weight slightly off the stack. 
+This is the starting position for the exercise.
+Squeeze the hamstrings and curl the weight up as far as possible.
+Squeeze the hamstring hard, and then slowly lower the weight back to the starting position.
+Repeat for desired reps.",
+		"https://34.73.120.24/media/1678933866.9599228.gif"
+	]
+}
+```
 ### Endpoint: *GET /machine/* label
 Image label passed in the URL above
 ### Request Parameters
