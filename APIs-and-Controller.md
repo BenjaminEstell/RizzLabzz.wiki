@@ -105,7 +105,7 @@ Sends related machine title to server and returns machine identification, usage 
 
 ## Post Machine Information
 Sends machine instructions, muscle information, machine images (gifs), and muscle images to be stored in the database / server
-### Endpoint: *POST/machine/*
+### Endpoint: *POST/machine/instructions*
 ### Request Parameters
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
