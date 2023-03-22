@@ -1,5 +1,6 @@
 # API
-## Get Machine Information (GET version for Skeletal Product. POST version for MVP)
+## Get Machine Information
+(GET version for Skeletal Product. POST version for MVP)
 Sends captured or uploaded image to server and returns machine identification, usage instructions, muscle groups targeted, and similar machines.
 ### Endpoint: *POST/machine/* label
 Image label passed in the URL above
