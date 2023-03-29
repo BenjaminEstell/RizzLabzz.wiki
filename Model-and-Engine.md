@@ -2,7 +2,7 @@
 ![Story Map and Engine Architecture](https://user-images.githubusercontent.com/122689291/226206506-1c36c474-3426-425f-8e12-c9c0d5b54944.jpg)
 
 # Engine Architecture
-![Story Map and Engine Architecture (1)](https://user-images.githubusercontent.com/122689291/226206509-9da69e46-02d5-4d99-8def-b3cd8c58a87c.jpg)
+![Story Map and Engine Architecture](https://user-images.githubusercontent.com/122689291/228645613-1a37711c-8ba0-432c-b3de-aa26cdb2bac5.jpg)
 
 ## Frontend
 The user starts by opening up the GymBro app on their phone, where they will be presented with a frontend written in Kotlin. Next, the user will be able to either take a photo of a gym machine in the app or choose an image from their existing photos. Once an image has been selected, it is sent to our Roboflow-hosted CV model (trained using physically obtained images of machines in local gyms), which generates object label predictions, bounding boxes, and confidence levels. GymBro selects the best object label and sends that label to our backend server.
