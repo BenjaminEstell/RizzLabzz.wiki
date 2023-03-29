@@ -1,6 +1,6 @@
 # API
 ## Get Machine Information
-Sends captured or uploaded image to server and returns machine identification, usage instructions, muscle groups targeted, and similar machines.
+Sends machine label to server and returns machine usage instructions and muscle groups targeted with corresponding images.
 ### Implementation: [Link to source code]
 ### Endpoint: *POST/machine/* label
 Image label passed in the URL above
@@ -73,10 +73,35 @@ Nothing
 ![API Visual (2)](https://user-images.githubusercontent.com/71560627/226142345-fe421c39-8e6a-43a8-a066-a4ad4556b338.png)
 
 # Third-Party SDKs
-#### Roboflow Object Detection Inference. https://docs.roboflow.com/adding-data/object-detection
+#### Roboflow Object Detection Inference
+##### https://docs.roboflow.com/adding-data/object-detection
+Sends captured image or uploaded image to Roboflow Object Detection Network and returns detected images.
+### Implementation: [Link to source code]
+### Request Parameters
+| Key   | Type | Description |
+|-------|------|-------------|
+| image | JPG | machine image |
  
+### Returns
+| Key   | Type | Description |
+|-------|------|-------------|
+| image | JPG | machine image |
+
 ![API Visual (1)](https://user-images.githubusercontent.com/122689291/228658489-92ce7767-ea76-4e83-9997-91a5f1187b5e.jpg)
 
-#### Google Cloud’s Optical Character Recognition
+#### Google Cloud’s Optical Character Recognition 
+##### https://cloud.google.com/vision/docs/ocr
+Sends cropped image to GCloud and returns detected text.
+### Implementation: [Link to source code]
+### Request Parameters
+| Key   | Type | Description |
+|-------|------|-------------|
+| image | JPG | cropped machine image |
+
+### Returns
+| Key   | Type | Description |
+|-------|------|-------------|
+| image | JPG | machine image |
+
 ![API Visual (2)](https://user-images.githubusercontent.com/122689291/228658536-11160146-ff4e-4566-afff-3e570f03f503.jpg)
 
