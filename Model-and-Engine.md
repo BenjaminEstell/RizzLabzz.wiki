@@ -5,10 +5,10 @@
 ![Story Map and Engine Architecture](https://user-images.githubusercontent.com/122689291/228645937-c609f31b-5f2c-4fa6-aa76-6da3405611ea.jpg)
 
 ## Engine Components
-#### Client app
+#### Client App
 Our client app uses the device's camera or gallery to capture or retrieve an image the user would like to analyze. This image is stored in a local folder on the device. In the above diagram, the client app consists of the four components on the left hand side. 
 [Code Link]
-#### Client API router
+#### Client API Router
 Once the image has been captured or retrieved from the gallery, it is sent to the Roboflow API. The response from Roboflow contains a list of objects identified in the image with their corresponding confidence levels and bounding boxes. The client API router unpacks the response and chooses the best object for the image by picking the label with the largest bounding box, since that label most likely corresponds to the machine in the foreground of the image. The client app also crops the image based on the bounding box of the label, and sends the cropped image and label to the server API router.
 [Code Link]
 #### Roboflow CV Network
