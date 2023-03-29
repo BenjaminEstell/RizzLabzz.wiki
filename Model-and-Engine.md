@@ -26,7 +26,3 @@ The GCloud OCR network identifies text strings found in the input image and retu
 #### Database
 The database is a postgreSQL database with 6 tables, each corresponding to a particular manufacturer. One table is specified "generic" for machines for which a manufacturer name is not found by the GCloud OCR network. Each row in a table corresponds to a machine, with columns for the machine's name, usage instructions, usage gif URL, muscle information, and muscle image URL. These images are stored on the server file system and the URLs are sent to the client to display the images.
 [Code Link]
-
-# Engine Architecture
-![Story Map and Engine Architecture](https://user-images.githubusercontent.com/122689291/228645937-c609f31b-5f2c-4fa6-aa76-6da3405611ea.jpg)
-
