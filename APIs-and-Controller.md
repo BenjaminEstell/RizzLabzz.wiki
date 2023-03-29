@@ -1,6 +1,7 @@
 # API
 ## Get Machine Information
 Sends captured or uploaded image to server and returns machine identification, usage instructions, muscle groups targeted, and similar machines.
+### Implementation: [Link to source code]
 ### Endpoint: *POST/machine/* label
 Image label passed in the URL above
 ### Request Parameters
@@ -43,28 +44,10 @@ Repeat for desired reps.",
 
 ![API Visual](https://user-images.githubusercontent.com/71560627/226142246-1b3a70e4-aebf-4f3b-970d-19f6415329aa.png)
 
-## Get Related Machines
-Sends related machine title to server and returns machine identification, usage instructions, muscle groups targeted, and similar machines.
-### Endpoint: *GET /related/*
-### Request Parameters
-| Key   | Container | Type | Description |
-|-------|-----------|------|-------------|
-| related-machine-title |  JSON | String | Title of related machine client is requesting information about |
-
-### Returns
-| Key   | Container | Type | Description |
-|-------|-----------|------|-------------|
-| machine-type| JSON | String | Machine type |
-| machine-usage-instructions| JSON | String | Paragraph of instructions |
-| machine-usage-photo| Image | JPG  | Image showing proper machine use |
-| machine-muscles-targeted| JSON | String | Paragraph of information on muscles targeted by the machine |
-| machine-muscles-photo| Image | JPG  | Image showing muscles targeted by the machine |
-| related-machines| JSON Array | String Array | List of machines that target the same muscle group |
-
-![API Visual (1)](https://user-images.githubusercontent.com/122689291/216471490-eb96cbcb-6d8b-4292-ba11-e9e148a3543f.jpg)
 
 ## Post Machine Information
 Sends machine instructions, muscle information, machine images (gifs), and muscle images to be stored in the database / server
+### Implementation: [Link to source code]
 ### Endpoint: *POST/machine/instructions*
 ### Request Parameters
 | Key   | Container | Type | Description |
@@ -90,7 +73,10 @@ Nothing
 ![API Visual (2)](https://user-images.githubusercontent.com/71560627/226142345-fe421c39-8e6a-43a8-a066-a4ad4556b338.png)
 
 # Third-Party SDKs
-##### Roboflow Object Detection Inference. https://docs.roboflow.com/adding-data/object-detection 
-##### Google Cloud’s Optical Text Detection
-##### OkHttp SDK
+#### Roboflow Object Detection Inference. https://docs.roboflow.com/adding-data/object-detection
+ 
+![API Visual (1)](https://user-images.githubusercontent.com/122689291/228658489-92ce7767-ea76-4e83-9997-91a5f1187b5e.jpg)
+
+#### Google Cloud’s Optical Character Recognition
+![API Visual (2)](https://user-images.githubusercontent.com/122689291/228658536-11160146-ff4e-4566-afff-3e570f03f503.jpg)
 
