@@ -74,7 +74,7 @@ Nothing
 
 # Third-Party SDKs
 #### Roboflow Object Detection Inference
-##### https://docs.roboflow.com/adding-data/object-detection
+##### https://docs.roboflow.com/inference/hosted-api
 Sends captured image or uploaded image to Roboflow Object Detection Network and returns detected images.
 ### Implementation: [Link to source code]
 ### Request Parameters
@@ -82,10 +82,35 @@ Sends captured image or uploaded image to Roboflow Object Detection Network and 
 |-------|------|-------------|
 | image | JPG | machine image |
  
-### Returns
+### Returns (For each object detected)
 | Key   | Type | Description |
 |-------|------|-------------|
-| image | JPG | machine image |
+| x | int | x coordiante of bounding box |
+| y | int | y coordiante of bounding box |
+| width | int | width of bounding box |
+| height | int | height of bounding box |
+| class | string | machine label |
+| confidence | decimal | confidence level of label |
+
+### JSON Example
+```
+{
+    "predictions": [
+        {
+            "x": 189.5,
+            "y": 100,
+            "width": 163,
+            "height": 186,
+            "class": "helmet",
+            "confidence": 0.544
+        }
+    ],
+    "image":
+        {"width": 2048,
+        "height": 1371
+        }
+}
+```
 
 ![API Visual (1)](https://user-images.githubusercontent.com/122689291/228658489-92ce7767-ea76-4e83-9997-91a5f1187b5e.jpg)
 
@@ -101,7 +126,34 @@ Sends cropped image to GCloud and returns detected text.
 ### Returns
 | Key   | Type | Description |
 |-------|------|-------------|
-| image | JPG | machine image |
+| description | string | machine image |
+| vertices | xy pair | vertex 1 |
+| vertices | xy pair | vertex 2 |
+| vertices | xy pair | vertex 3 |
+| vertices | xy pair | vertex 4 |
+
+### JSON Example for each text string
+```
+description: "EAGLE"
+bounding_poly {
+  vertices {
+    x: 1459
+    y: 1133
+  }
+  vertices {
+    x: 1599
+    y: 1123
+  }
+  vertices {
+    x: 1600
+    y: 1144
+  }
+  vertices {
+    x: 1460
+    y: 1154
+  }
+}
+```
 
 ![API Visual (2)](https://user-images.githubusercontent.com/122689291/228658536-11160146-ff4e-4566-afff-3e570f03f503.jpg)
 
