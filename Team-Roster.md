@@ -6,4 +6,5 @@
 ### Eric Chen
 ### Matthew Yao
 
-![Story Map and Engine Architecture](https://user-images.githubusercontent.com/122689291/216371108-789957d8-ae48-4cb5-9a80-60fd0fee7496.jpg)
+![Final Presentation](https://user-images.githubusercontent.com/122689291/228545918-c72c3ca7-d511-4d3e-9e1c-5424549f5c93.jpg)
+
