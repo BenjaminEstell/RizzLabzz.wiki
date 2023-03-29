@@ -1,6 +1,6 @@
 ### Ben Estell
 ---
-Team Lead. Led team meetings, created presentations, created API, created and populated database, helped configure Google OCR integration with the GymBro server.
+Team Lead. Led weekly team meetings to plan and review sprints. Helped create team presentations and demoes. Created API and implemented server code for it. Created and populated database from data adapted from muscleandstrength.com and fitnessprogrammer.com. Helped configure Google Optical Character Recognition integration with the GymBro server.
 
 ### Eric An
 ---
