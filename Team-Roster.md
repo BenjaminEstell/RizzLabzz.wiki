@@ -1,7 +1,8 @@
 ## RizzLabzz Team Roster
 -------------
 ### Ben Estell
--------------
+----------
+Contributions: 
 ### Eric An
 -------------
 ### Ananya Sharma
