@@ -15,9 +15,19 @@ To deploy any changes to the hosted server's database:
 3. Connect to the database: \connect machines
 4. Use SQL commands to edit the database.
 
+To install Google Cloud OCR to the server:
+1. Download the Google Cloud CLI https://cloud.google.com/sdk/docs/install 
+2. Initialize gcloud https://cloud.google.com/sdk/docs/initializing
+3. Create a gcloud project
+4. Enable Vision API
+5. Configure Roles
+6. Download the gcloud vision client python library
+7. Run the server
+
 ## Third-Party Dependencies
 
 - Roboflow https://github.com/roboflow
+
 - Google Cloud’s OCR https://cloud.google.com/vision/docs/ocr
 - OkHttp SDK https://square.github.io/okhttp/
 
