@@ -101,7 +101,7 @@ Sends captured image or uploaded image to Roboflow Object Detection Network and 
             "y": 100,
             "width": 163,
             "height": 186,
-            "class": "helmet",
+            "class": "torso-rotation-machine",
             "confidence": 0.544
         }
     ],
