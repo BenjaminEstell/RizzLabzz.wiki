@@ -57,6 +57,7 @@ Sends machine instructions, muscle information, machine images (gifs), and muscl
 | machine-instructions| JSON | String | Paragraph of instructions |
 | machine-gif| Image | GIF | Gif showing proper machine use |
 | muscles| JSON | String | Paragraph of information on muscles targeted by the machine |
+| muscle-image | Image | JPG | Image of muscle groups targeted |
 
 ### Returns
 Nothing
