@@ -87,7 +87,7 @@ Sends captured image or uploaded image to Roboflow Object Detection Network and 
 |-------|------|-------------|
 | image | JPG | machine image |
 
-The Roboflow API is used to detect objects 
+The Roboflow Hosted Inference API is used to detect objects, in our case gym machines, in an image. Roboflow accepts an image as input, plus our model's Roboflow API key, which is used for verification. After processing the image, Roboflow returns all objects found in the image with confidence above a threshold set by the client. Each object returned contains an x coordinate, y coordinate, width, height, class, and confidence. The x and y coordinates locate the upper left corner of the bounding box, while the width and height values define the rest of the bounding box. The class is the label of the object, in our case, the label of the machine. The confidence , 0-1, returns the confidence level for the predicted object. Roboflow also returns the original image's width and height for reference.
  
 ### Returns (For each object detected)
 | Key   | Type | Description |
@@ -120,6 +120,7 @@ The Roboflow API is used to detect objects
 ```
 
 ![API Visual (1)](https://user-images.githubusercontent.com/122689291/228658489-92ce7767-ea76-4e83-9997-91a5f1187b5e.jpg)
+The visual outlays the data flow for the Roboflow Hosted Inference API. The client sends the image to Roboflow, and Roboflow returns a list of objects detected. The API is hosted by Roboflow, but the model is specific to GymBro and GymBro's custom dataset.
 
 #### Google Cloud’s Optical Character Recognition 
 ##### https://cloud.google.com/vision/docs/ocr
@@ -129,6 +130,8 @@ Sends cropped image to GCloud and returns detected text.
 | Key   | Type | Description |
 |-------|------|-------------|
 | image | JPG | cropped machine image |
+
+The GCloud Optical Character Recognition API detects text in an image and returns each text object, including vertices for all four corners of a bounding box for the text. GCloud verifies the authenticity of the request via its client library, which is installed on the GymBro server.
 
 ### Returns
 | Key   | Type | Description |
@@ -163,4 +166,4 @@ bounding_poly {
 ```
 
 ![API Visual (2)](https://user-images.githubusercontent.com/122689291/228658536-11160146-ff4e-4566-afff-3e570f03f503.jpg)
-
+The visual shows the data flow for the GCloud OCR API. The client, in this case the GymBro server, sends the image to GCloud, which returns a list of text objects found in the image.
