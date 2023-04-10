@@ -7,6 +7,8 @@ Team Lead. Led weekly team meetings to plan and review sprints. Helped create te
 
 ### Ananya Sharma
 ---
+Frontend Engineer. Helped create team presentations, demoes, and populate dataset used in training CV model. Worked on frontend team to 
+handle server response and implement UI/UX design features in Kotlin. 
 
 ### Gabe Cohen
 ---
