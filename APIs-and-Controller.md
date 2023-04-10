@@ -10,6 +10,8 @@ Image label passed in the URL above
 | label | URL | string | machine label |
 | image | Multipart Form | JPG | cropped machine image |
 
+The Get Machine Information API takes a cropped image of a gym machine and uses a GCloud Optical Character Recognition network to identify the machine's manufacturer label. The server uses the manufacturer, as well as the machine label passed in the API URL to retrieve the machine's usage instructions, usage GIF, muscle groups targeted, and muscle image from the database. This information is returned to the client in the JSON object as defined below.
+
 ### Returns
 | Key   | Container | Type | Description |
 |-------|-----------|------|-------------|
@@ -27,20 +29,15 @@ Image label passed in the URL above
 ```
 {
 	"machine-info": [
-		"lying-down-leg-curl",
-		"The lying leg curl is a great exercise to isolate the hamstrings. 
-Set up for the leg curl by selecting the weight you want to use on the stack and adjusting the padding to suit your leg length.
-Lay face down on the machine. The padding should be positioned just above the back of your ankles. 
-If it's higher than that, adjust the length.
-Tense up the hamstrings by taking the weight slightly off the stack. 
-This is the starting position for the exercise.
-Squeeze the hamstrings and curl the weight up as far as possible.
-Squeeze the hamstring hard, and then slowly lower the weight back to the starting position.
-Repeat for desired reps.",
-		"https://34.73.120.24/media/1678933866.9599228.gif"
+		"chest-press",
+		"Select the desired resistance on the weight stack and insert the pin.Adjust the seat so that the handles are a couple inches away from your chest.Sit down on the machine and grip the handles horizontally.Take a deep breath and push your hands away from your chest, extending your elbows. As you lock out your elbows, exhale to complete the repetition.Bring your hands back to resting position and repeat for the desired number of repetitions.",
+		"https://34.73.169.40/media/1680908354.620703.gif",
+		"The chest press isolates the chest, and slightly activates the shoulders and triceps. Other variations of the chest press, the decline chest press and incline chest press, activate the lower and upper chest respectively. ",
+		"https://34.73.169.40/media/1680908354.6219807.jpeg"
 	]
 }
 ```
+The above JSON returns a list of information about the machine. The first element is the machine's label, which is identical to the label passed in the API URL. The second element is a string of machine usage instructions. This string gives user's brand-specific instructions on how to use the machine. The third element is a URL for a GIF demonstrating the proper usage of the machine. This GIF is hosted on the GymBro server and can be accessed via the URL by the client. The fourth element is a string of text that describes the muscles targeted by the machine. This string gives users specific information that can be useful in planning movements and sets relating to the machine. The fifth and final element is a URL for an image highlighting the muscles targeted by the machine. This image complements the above text and gives the users another representation of the information.
 
 ![API Visual](https://user-images.githubusercontent.com/71560627/226142246-1b3a70e4-aebf-4f3b-970d-19f6415329aa.png)
 
