@@ -80,18 +80,20 @@ The above visual shows the flow of data from the client to the server. The text 
 # Third-Party SDKs
 #### Roboflow Object Detection Inference
 ##### https://docs.roboflow.com/inference/hosted-api
-Sends captured image or uploaded image to Roboflow Object Detection Network and returns detected images.
+Sends captured image or uploaded image to Roboflow Object Detection Network and returns detected object labels, bounding boxes, and confidence levels.
 ### Implementation: [Link to source code]
 ### Request Parameters
 | Key   | Type | Description |
 |-------|------|-------------|
 | image | JPG | machine image |
+
+The Roboflow API is used to detect objects 
  
 ### Returns (For each object detected)
 | Key   | Type | Description |
 |-------|------|-------------|
-| x | int | x coordiante of bounding box |
-| y | int | y coordiante of bounding box |
+| x | int | x coordinate of bounding box |
+| y | int | y coordinate of bounding box |
 | width | int | width of bounding box |
 | height | int | height of bounding box |
 | class | string | machine label |
