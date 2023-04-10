@@ -30,9 +30,15 @@ The Get Machine Information API takes a cropped image of a gym machine and uses 
 {
 	"machine-info": [
 		"chest-press",
-		"Select the desired resistance on the weight stack and insert the pin.Adjust the seat so that the handles are a couple inches away from your chest.Sit down on the machine and grip the handles horizontally.Take a deep breath and push your hands away from your chest, extending your elbows. As you lock out your elbows, exhale to complete the repetition.Bring your hands back to resting position and repeat for the desired number of repetitions.",
+		"Select the desired resistance on the weight stack and insert the pin.
+Adjust the seat so that the handles are a couple inches away from your chest.
+Sit down on the machine and grip the handles horizontally.
+Take a deep breath and push your hands away from your chest, extending your elbows. 
+As you lock out your elbows, exhale to complete the repetition.
+Bring your hands back to resting position and repeat for the desired number of repetitions.",
 		"https://34.73.169.40/media/1680908354.620703.gif",
-		"The chest press isolates the chest, and slightly activates the shoulders and triceps. Other variations of the chest press, the decline chest press and incline chest press, activate the lower and upper chest respectively. ",
+		"The chest press isolates the chest, and slightly activates the shoulders and triceps. 
+Other variations of the chest press, the decline chest press and incline chest press, activate the lower and upper chest respectively. ",
 		"https://34.73.169.40/media/1680908354.6219807.jpeg"
 	]
 }
@@ -41,9 +47,10 @@ The above JSON returns a list of information about the machine. The first elemen
 
 ![API Visual](https://user-images.githubusercontent.com/71560627/226142246-1b3a70e4-aebf-4f3b-970d-19f6415329aa.png)
 
+This visual shows the entire process of displaying information from an image of a gym machine. The captured image is handled by the client app and sent to the Roboflow API, which runs the image through an object detection network trained on our custom dataset. The model infers object predictions from the image and returns labels, bounding boxes, and confidence levels. The client selects the label with the largest bounding box, which should correspond to the machine in the foreground of the image (the machine the user intended to analyze). The client crops the image to this size and sends that cropped image along with the image label to the server. The server returns with relevant machine information from the database.
 
 ## Post Machine Information
-Sends machine instructions, muscle information, machine images (gifs), and muscle images to be stored in the database / server
+Sends machine instructions, muscle information, machine images (gifs), and muscle images to be stored in the database and sever file system.
 ### Implementation: [Link to source code]
 ### Endpoint: *POST/machine/instructions*
 ### Request Parameters
@@ -56,6 +63,7 @@ Sends machine instructions, muscle information, machine images (gifs), and muscl
 | muscles| JSON | String | Paragraph of information on muscles targeted by the machine |
 | muscle-image | Image | JPG | Image of muscle groups targeted |
 
+The Post Machine Information API is used to populate the database and server file system with the relevant machine information. We used Insomnia to make these requests and populate the database with instructions, muscle descriptions, gifs, and images which were adapted from muscleandstrength.com and fitnessprogrammer.com.
 ### Returns
 Nothing
 ### Response Codes
@@ -67,6 +75,7 @@ Nothing
 | 500 | Server error |
 
 ![API Visual (2)](https://user-images.githubusercontent.com/71560627/226142345-fe421c39-8e6a-43a8-a066-a4ad4556b338.png)
+The above visual shows the flow of data from the client to the server. The text strings are stored directly in the database, while the images and gifs are stored in the server file system, and their URLs are stored in the database.
 
 # Third-Party SDKs
 #### Roboflow Object Detection Inference
