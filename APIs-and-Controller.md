@@ -77,7 +77,7 @@ Nothing
 ![API Visual (2)](https://user-images.githubusercontent.com/71560627/226142345-fe421c39-8e6a-43a8-a066-a4ad4556b338.png)
 The above visual shows the flow of data from the client to the server. The text strings are stored directly in the database, while the images and gifs are stored in the server file system, and their URLs are stored in the database.
 
-# Third-Party SDKs
+# Third-Party APIs
 #### Roboflow Object Detection Inference
 ##### https://docs.roboflow.com/inference/hosted-api
 Sends captured image or uploaded image to Roboflow Object Detection Network and returns detected object labels, bounding boxes, and confidence levels.
