@@ -25,7 +25,13 @@ The server API router receives a cropped image and machine label from the client
 The server engine handles dataflow between server components like the API router, GCloud network, and database. The engine picks out gym equipment manufacturer's names from the text returned from the GCloud OCR Network. This manufacturer name is used to deliver more specific instructions to the user. The engine uses the machine label from the client and the manufacturer name to query the database for the proper usage instructions, usage gif, muscle groups targeted, and muscle image. This data is then passed to the server API Router to be sent to the client.
 [Code Link]
 #### GCloud OCR Network
-The GCloud OCR network identifies text strings found in the input image and returns them. This network is a pretrained, ready-to-go network from Google Cloud.
+The GCloud OCR network identifies text strings found in the input image and returns them. This network uses a Convolutional Neural Network (CNN) to first identify where in the image text is located as well as a language model to determine the specific text of each text object. A graphic below shows the architecture of a general CNN.
+![Schematic-diagram-of-a-basic-convolutional-neural-network-CNN-architecture-26 (1)](https://user-images.githubusercontent.com/122689291/231566670-7e76d6b7-b080-414e-8297-f0c50f246f35.png)
+CNN Graphic from ResearchGate
+
+One observation we noticed was that the GCloud OCR network consistently recognized the Cybex logo as "SCybex", by identifying the logo as an 'S'. Below, you can see how it would be easy for a neural network to make this mistake. We simply had to account for this by including "SCybex" when searching for a manufacturer name in the detected text list.
+![IMG_0558 HEIC](https://user-images.githubusercontent.com/122689291/231567049-e05f31bd-09de-44d4-b941-4e5624053a51.jpg)
+
 [Code Link]
 #### Database
 The database is a postgreSQL database with 6 tables, each corresponding to a particular manufacturer. One table is specified "generic" for machines for which a manufacturer name is not found by the GCloud OCR network. Each row in a table corresponds to a machine, with columns for the machine's name, usage instructions, usage gif URL, muscle information, and muscle image URL. These images are stored on the server file system and the URLs are sent to the client to display the images.
