@@ -30,7 +30,8 @@ The GCloud OCR network identifies text strings found in the input image and retu
 CNN Graphic from ResearchGate
 
 One observation we noticed was that the GCloud OCR network consistently recognized the Cybex logo as "SCybex", by identifying the logo as an 'S'. Below, you can see how it would be easy for a neural network to make this mistake. We simply had to account for this by including "SCybex" when searching for a manufacturer name in the detected text list.
-![IMG_0558 HEIC](https://user-images.githubusercontent.com/122689291/231567049-e05f31bd-09de-44d4-b941-4e5624053a51.jpg)
+![IMG_0558 HEIC](https://user-images.githubusercontent.com/122689291/231567903-3220be00-9351-4a2f-880e-40e50c313935.jpg)
+
 
 [Code Link]
 #### Database
