@@ -39,3 +39,10 @@ GymBro button and “x” button return users to home to analyze another machine
 Similar machines links to machine info of similar machines.
 
 ![Untitled drawing (4)](https://user-images.githubusercontent.com/122689291/226001955-13dd1eb1-476b-4f37-9856-80d62c1f2750.jpg)
+
+GitHub Links: [MainActivity](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt), [Machine](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/Machine.kt) and [MachineActivity](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MachineActivity.kt) 
+* [getMachine (in MachineActivity)](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MachineActivity.kt#L24-L70)
+* [populateCard (in MainActivity)](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L407-L440)
+* [machine_card.xml](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/res/layout/machine_card.xml)
+
+After the image is analyzed and a label for the machine is returned, getMachine is called. In the getMachine function, a POST request is sent to the database and upon receiving a response in the form of a JSONArray (stored in variable machineData), the machine object, which is defined in Machine.kt, is populated with its corresponding string attributes. The getMachine returns that machine object, which is used to populate the scrollable machine card after populateCard is called. Lastly, the populateCard function modifies the text of machine_card.xml based on the machine object. 
