@@ -30,6 +30,10 @@ Automatically moves to next view when data returns from server.
 
 ![Untitled drawing (3)](https://user-images.githubusercontent.com/122689291/226001882-da0b5a9a-e1ec-4dfb-8dba-9979fdd9cd0c.jpg)
 
+GitHub Links: ([Analyzing] 
+(https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L187-L190))
+* [analyze](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L268-L395)
+
 ## Displayed Information and Machine Card
 Machine information is scrollable, allowing users to see more or less of the machine card and return home to analyze another machine.
 GymBro button and “x” button return users to home to analyze another machine. This button was added because of poor user performance on usability test task #2. (0% success rate) 
