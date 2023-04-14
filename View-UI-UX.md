@@ -16,6 +16,14 @@ Gallery icon allows users to upload an image from the gallery.
 
 ![Untitled drawing (2)](https://user-images.githubusercontent.com/122689291/226001801-2d807c17-be53-4eb7-a589-46cd0e0fcbdd.jpg)
 
+GitHub Links: ([MainActivity](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt))
+* [onCreate](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L61-L118)
+* [takePhoto](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L120-L191)
+* [startCamera](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L198-L230)
+* [pickMedia](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L78-L114)
+
+In MainActivity, the GymBro home screen is created via the onCreate function. When imageCaptureButton is clicked, the takePhoto function is called. The takePhoto function allows an image to captured and saved so it can be processed and analyzed for backend API calls. Similarly, when a visual media is picked from a camera gallery, pickMedia is executed, a photo picker that allows users to choose only images is launched, and the image is saved so it can be analyzed. 
+
 ## Image Processing
 Analyzing view displayed while server processes image.
 Automatically moves to next view when data returns from server.
