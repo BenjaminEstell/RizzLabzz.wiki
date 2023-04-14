@@ -1,5 +1,6 @@
 ## UIUX Design
 ![Untitled drawing (5)](https://user-images.githubusercontent.com/122689291/226001995-40a62f24-ce7b-4049-81a8-bf510fe11382.jpg)
+In the home screen (first picture), there are three notable features: a home button at the top, a shutter button at the bottom, and an image gallery button at the bottom right. Successfully taking a photo will lead to an "Analyzing" view (second picture). When the image gallery button is pressed, the user is brought to a screen similar to the one in the third picture, and after successfully selecting an image to upload, they are also led to the "Analyzing view". After the backend server has identified the machine, it will send back information on the machine in the form of a scrollable card view that appears from the bottom portion of the screen (fourth picture). This card view includes the machine's name, its usage instructions, as well as the muscle groups that are targeted by the exercise (fifth picture). Users can exit the card view by pressing the "x" button at its top left or swiping down from the top of the card view to remove it. At any point, the user can also press the home button at the top of the screen to return to the home screen.
 
 ## UIUX Flow Map
 ![Untitled drawing (1)](https://user-images.githubusercontent.com/122689291/226001723-b20540c1-10db-48dd-ad27-d8fe8a36f4ab.jpg)
