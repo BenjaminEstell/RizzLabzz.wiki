@@ -33,6 +33,8 @@ Automatically moves to next view when data returns from server.
 GitHub Links: ([Analyzing](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L187-L190))
 * [analyze](https://github.com/BenjaminEstell/RizzLabzz/blob/main/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L268-L395)
 
+In MainActivity, after an image has been taken or selected, its URI is converted to the corresponding path and sent to the analyze function. In this analyze function, an HTTP request is made to Roboflow, which crops the image to the machine's bounding box and returns with a label. The label is then sent to the getMachine function discussed below.
+
 ## Displayed Information and Machine Card
 Machine information is scrollable, allowing users to see more or less of the machine card and return home to analyze another machine.
 GymBro button and “x” button return users to home to analyze another machine. This button was added because of poor user performance on usability test task #2. (0% success rate) 
