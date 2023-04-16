@@ -1,7 +1,7 @@
 # API
 ## Get Machine Information
 Sends machine label to server and returns machine usage instructions and muscle groups targeted with corresponding images.
-### Implementation: [Link to source code]
+### Implementation: [[Link to source code](https://github.com/BenjaminEstell/RizzLabzz/blob/c0155c18e652c56d816fc34f3e02072ab3dcbc31/server/app/views.py#L75-L122)]
 ### Endpoint: *POST/machine/* label
 Image label passed in the URL above
 ### Request Parameters
@@ -51,7 +51,7 @@ This visual shows the entire process of displaying information from an image of 
 
 ## Post Machine Information
 Sends machine instructions, muscle information, machine images (gifs), and muscle images to be stored in the database and sever file system.
-### Implementation: [Link to source code]
+### Implementation: [[Link to source code]](https://github.com/BenjaminEstell/RizzLabzz/blob/c0155c18e652c56d816fc34f3e02072ab3dcbc31/server/app/views.py#L14-L67)
 ### Endpoint: *POST/machine/instructions*
 ### Request Parameters
 | Key   | Container | Type | Description |
@@ -75,6 +75,7 @@ Nothing
 | 500 | Server error |
 
 ![API Visual (2)](https://user-images.githubusercontent.com/71560627/226142345-fe421c39-8e6a-43a8-a066-a4ad4556b338.png)
+
 The above visual shows the flow of data from the client to the server. The text strings are stored directly in the database, while the images and gifs are stored in the server file system, and their URLs are stored in the database.
 
 # Third-Party APIs
@@ -120,6 +121,7 @@ The Roboflow Hosted Inference API is used to detect objects, in our case gym mac
 ```
 
 ![API Visual (1)](https://user-images.githubusercontent.com/122689291/228658489-92ce7767-ea76-4e83-9997-91a5f1187b5e.jpg)
+
 The visual outlays the data flow for the Roboflow Hosted Inference API. The client sends the image to Roboflow, and Roboflow returns a list of objects detected. The API is hosted by Roboflow, but the model is specific to GymBro and GymBro's custom dataset.
 
 #### Google Cloud’s Optical Character Recognition 
@@ -166,4 +168,5 @@ bounding_poly {
 ```
 
 ![API Visual (2)](https://user-images.githubusercontent.com/122689291/228658536-11160146-ff4e-4566-afff-3e570f03f503.jpg)
+
 The visual shows the data flow for the GCloud OCR API. The client, in this case the GymBro server, sends the image to GCloud, which returns a list of text objects found in the image.
