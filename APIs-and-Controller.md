@@ -82,7 +82,7 @@ The above visual shows the flow of data from the client to the server. The text 
 #### Roboflow Object Detection Inference
 ##### https://docs.roboflow.com/inference/hosted-api
 Sends captured image or uploaded image to Roboflow Object Detection Network and returns detected object labels, bounding boxes, and confidence levels.
-### Implementation: [Link to source code]
+### Implementation: [[Call to Roboflow API](https://github.com/BenjaminEstell/RizzLabzz/blob/c0155c18e652c56d816fc34f3e02072ab3dcbc31/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L274-L314)]
 ### Request Parameters
 | Key   | Type | Description |
 |-------|------|-------------|
@@ -127,7 +127,7 @@ The visual outlays the data flow for the Roboflow Hosted Inference API. The clie
 #### Google Cloud’s Optical Character Recognition 
 ##### https://cloud.google.com/vision/docs/ocr
 Sends cropped image to GCloud and returns detected text.
-### Implementation: [Link to source code]
+### Implementation: [[Call to GCloud's API](https://github.com/BenjaminEstell/RizzLabzz/blob/c0155c18e652c56d816fc34f3e02072ab3dcbc31/server/app/ocr.py#L1-L12)]
 ### Request Parameters
 | Key   | Type | Description |
 |-------|------|-------------|
