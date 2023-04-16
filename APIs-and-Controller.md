@@ -82,7 +82,7 @@ The above visual shows the flow of data from the client to the server. The text 
 #### Roboflow Object Detection Inference
 ##### https://docs.roboflow.com/inference/hosted-api
 Sends captured image or uploaded image to Roboflow Object Detection Network and returns detected object labels, bounding boxes, and confidence levels.
-### Implementation: [[Call to Roboflow API](https://github.com/BenjaminEstell/RizzLabzz/blob/c0155c18e652c56d816fc34f3e02072ab3dcbc31/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L274-L314)]
+### Implementation: [[Call to Roboflow's API](https://github.com/BenjaminEstell/RizzLabzz/blob/c0155c18e652c56d816fc34f3e02072ab3dcbc31/app/src/main/java/edu/umich/mlyao/gymbrofe/MainActivity.kt#L274-L314)]
 ### Request Parameters
 | Key   | Type | Description |
 |-------|------|-------------|
