@@ -2,7 +2,7 @@
 
 # Frontend
 
-Go to /RizzLabzz/Frontend in the github repo and click on the <> Code button and download the zip file. Open the file in Android Studio and click on the build button (upper right) to build the app. Select a device on which to run the project. Click the run button (also in the upper right) to build and run the project on the device you selected. Once the app is running, accept the permission to use the device camera.
+Go to /RizzLabzz/Frontend in the github repo and click on the <> Code button and download the zip file. Open the file in Android Studio and click on the build button (upper right) to build the app. Select a device on which to run the project. Click the run button (also in the upper right) to build and run the project on the device you selected. Once the app is running, accept the permission to use the device camera. Install the selfsigned.crt onto the device and trust to be able use the app.
 
 # Backend
 ## Server Deployment
