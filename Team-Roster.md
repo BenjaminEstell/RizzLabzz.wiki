@@ -16,6 +16,7 @@ handle server response and implement UI/UX design features in Kotlin.
 
 ### Eric Chen
 ---
+Frontend Developer. Wrote the foundation for main activity and the machine card layout. Created the scrollable machine card and the GymBro button. Helped populate the machine card and test the frontend code. Helped create team presentations and demoes. 
 
 ### Matthew Yao
 
