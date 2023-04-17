@@ -18,7 +18,12 @@ To deploy any changes to the hosted server's database:
 To deploy your own backend:
 1. Create a Google Cloud Platform account and follow the basic VM Instance setup: https://eecs441.eecs.umich.edu/asns/lab0-chatter-backend#gcp to obtain (your_server_IP) and (your_key).pem
 2. Prepare the backend for HTTPS connection from the app by obtaining a selfsigned.crt: https://eecs441.eecs.umich.edu/asns/lab0-chatter-backend#preparing-for-https 
-3. 
+3. SSH into the server: ssh -i (your_key).pem ubuntu@(your_server_IP)
+4. Install PostgreSql: server$ sudo apt install libpq-dev postgresql postgresql-contrib curl wget
+5. Log into an interactive Postgres session as user postgres: server$ sudo -u postgres psql and create a database: CREATE DATABASE (db_name); 
+6. Connect to the database you just created: \connect (db_name) and create a user with a password: CREATE USER (username) WITH PASSWORD (password);
+7. Create a table and use SQL commands to edit the database to look like the hosted server's database
+(Note: any files relating to the hosted server must be changed to the your own database)
 
 To install Google Cloud OCR to the server:
 1. Download the Google Cloud CLI https://cloud.google.com/sdk/docs/install 
