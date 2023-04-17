@@ -16,7 +16,8 @@ To deploy any changes to the hosted server's database:
 4. Use SQL commands to edit the database.
 
 To deploy your own backend:
-1. Create a Google Cloud Platform account and follow the basic VM Instance setup https://eecs441.eecs.umich.edu/asns/lab0-chatter-backend#gcp
+1. Create a Google Cloud Platform account and follow the basic VM Instance setup: https://eecs441.eecs.umich.edu/asns/lab0-chatter-backend#gcp
+2. Prepare the backend for HTTPS connection from the app by obtaining a selfsigned.crt: https://eecs441.eecs.umich.edu/asns/lab0-chatter-backend#preparing-for-https 
 
 To install Google Cloud OCR to the server:
 1. Download the Google Cloud CLI https://cloud.google.com/sdk/docs/install 
