@@ -7,10 +7,10 @@ Go to /RizzLabzz/Frontend in the github repo and click on the <> Code button and
 # Backend
 ## Server Deployment
 
-The server is currently hosted at 34.73.120.24
+The server is currently hosted at 34.73.169.40
 
 To deploy any changes to the hosted server's database:
-1. SSH into the server: ssh -i rizzlabzz.pem ubuntu@34.73.120.24
+1. SSH into the server: ssh -i rizzlabzz.pem ubuntu@34.73.169.40
 2. Log into an interactive Postgres (psql) session as user postgres: sudo -u postgres psql
 3. Connect to the database: \connect machines
 4. Use SQL commands to edit the database.
