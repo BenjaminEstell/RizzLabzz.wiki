@@ -13,6 +13,7 @@ handle server response and implement UI/UX design features in Kotlin.
 
 ### Gabe Cohen
 ---
+Backend Tester and Developer. Came up with the initial idea for the project. Assisted in the use of the Roboflow API in object detection from the trained model and contributed to its dataset. Researched technologies to utilize for optical character recognition and parsed/processed the output of the GCP Text Extraction Network.
 
 ### Eric Chen
 ---
