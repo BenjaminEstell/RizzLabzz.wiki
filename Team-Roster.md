@@ -4,7 +4,7 @@ Team Lead. Led weekly team meetings to plan and review sprints. Helped create te
 
 ### Eric An
 ---
-Fullstack Developer. Led the use of the Roboflow API in object detection from the trained model. Wrote the foundation of the analyze function in frontend and extracted bounding box information to be used in the server backend OCR function. Helped configure the Google Cloud Platform server for backend. 
+Backend Tester and Developer. Led the use of the Roboflow API in object detection from the trained model. Wrote the foundation of the analyze function in frontend and extracted bounding box information to be used in the server backend OCR function. Helped configure the Google Cloud Platform server for backend. 
 
 ### Ananya Sharma
 ---
