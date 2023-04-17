@@ -20,8 +20,8 @@ To deploy your own backend:
 2. Prepare the backend for HTTPS connection from the app by obtaining a selfsigned.crt: https://eecs441.eecs.umich.edu/asns/lab0-chatter-backend#preparing-for-https 
 3. SSH into the server: ssh -i (your_key).pem ubuntu@(your_server_IP)
 4. Install PostgreSql: server$ sudo apt install libpq-dev postgresql postgresql-contrib curl wget
-5. Log into an interactive Postgres session as user postgres: server$ sudo -u postgres psql and create a database: CREATE DATABASE (db_name); 
-6. Connect to the database you just created: \connect (db_name) and create a user with a password: CREATE USER (username) WITH PASSWORD (password);
+5. Log into an interactive Postgres session as user postgres: server$ sudo -u postgres psql and create a database: CREATE DATABASE machines; 
+6. Connect to the machines database you just created: \connect machines and create a user with a password: CREATE USER (username) WITH PASSWORD (password);
 7. Create a table and use SQL commands to edit the database to look like the hosted server's database
 
 (Note: any files relating to the hosted server must be changed to the your own database)
