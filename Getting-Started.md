@@ -23,7 +23,7 @@ To deploy your own backend:
 5. Log into an interactive Postgres session as user postgres: server$ sudo -u postgres psql and create a database: CREATE DATABASE machines; 
 6. Connect to the machines database you just created: \connect machines and create a user with a password: CREATE USER (username) WITH PASSWORD (password);
 7. Create a table and use SQL commands to edit the database to look like the hosted server's database
-
+![image](https://user-images.githubusercontent.com/79467621/232422956-721926dd-17ea-47e5-adfe-dd1a5f0f7603.png)
 (Note: any files relating to the hosted server must be changed to the your own database)
 
 To install Google Cloud OCR to the server:
